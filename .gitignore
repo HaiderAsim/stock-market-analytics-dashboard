@@ -1,0 +1,70 @@
+# ======================
+# Python
+# ======================
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# Virtual Environment
+venv/
+env/
+.venv/
+.env/
+
+# ======================
+# Environment Variables
+# ======================
+.env
+*.env
+config.py
+secrets.py
+
+# ======================
+# Database
+# ======================
+*.sql.backup
+*.dump
+db_config.py
+
+# ======================
+# Jupyter Notebooks
+# ======================
+.ipynb_checkpoints/
+*.ipynb
+
+# ======================
+# Data Files
+# ======================
+*.csv
+*.xlsx
+*.json
+data/
+
+# ======================
+# Power BI
+# ======================
+*.pbix.bak
+
+# ======================
+# VS Code
+# ======================
+.vscode/
+*.code-workspace
+
+# ======================
+# OS Files
+# ======================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ======================
+# Logs
+# ======================
+*.log
+logs/
